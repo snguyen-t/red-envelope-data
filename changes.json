@@ -1,6 +1,114 @@
 {
-  "version": 1,
-  "updated": "2026-12-30",
-  "offers": {},
-  "merged": {}
+ "version": 1,
+ "updated": "2026-12-31",
+ "offers": {
+  "b-citizens-bank-checking": {
+   "on": "2026-12-31",
+   "offer": {
+    "ended": true
+   }
+  },
+  "b-axos-bank-business": {
+   "on": "2026-12-31",
+   "offer": {
+    "value": 600,
+    "min": 600,
+    "dd": "no",
+    "cash": 51500,
+    "hold": null,
+    "note": "$100 for each month you meet the rules, up to 6 months.",
+    "before": [],
+    "extra": [
+     "Move in $1,000+ from another bank each month",
+     "Make 2 debit purchases of $50+ each month"
+    ],
+    "expires": "2027-01-31",
+    "endChecked": true,
+    "verified": "2026-12-31",
+    "link": "https://www.axosbank.com/business/axos-business-bundle",
+    "source": "https://www.axosbank.com/business/axos-business-bundle"
+   },
+   "rules": {
+    "again": "newOnly",
+    "months": null,
+    "from": null,
+    "claw": null,
+    "limit": "One Axos offer at a time",
+    "monthlyFee": 0,
+    "keep": "Both accounts open until each $100 is paid",
+    "note": "Not if the business had an account before October 2025 or an Axos bonus in the last 12 months"
+   },
+   "terms": {
+    "on": "2026-12-31",
+    "code": "SBB600",
+    "confirmed": [
+     "bonus",
+     "need",
+     "deposit",
+     "debit",
+     "also",
+     "ends",
+     "fee",
+     "avoid",
+     "stay",
+     "paid",
+     "new",
+     "limit"
+    ],
+    "rows": {
+     "deposit": "Average $1,500 in checking and $50,000 in savings each month",
+     "also": "Open checking and savings in one application",
+     "paid": "Within 15 business days after each month’s cycle"
+    }
+   }
+  },
+  "b-u-s-bank-business-savings": {
+   "on": "2026-12-31",
+   "offer": {
+    "kind": "bank",
+    "segment": "business",
+    "name": "U.S. Bank (business savings)",
+    "value": 300,
+    "min": 300,
+    "dd": "no",
+    "pull": "unknown",
+    "cash": 15000,
+    "hold": 60,
+    "expires": "2027-01-13",
+    "endChecked": true,
+    "verified": "2026-12-31",
+    "link": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-savings-account.html",
+    "source": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-savings-account.html"
+   },
+   "rules": {
+    "again": "unknown",
+    "limit": "One bonus per business",
+    "monthlyFee": 5,
+    "waive": "$500 daily balance",
+    "keep": "Open with $15,000 until day 60, then open until paid"
+   },
+   "terms": {
+    "on": "2026-12-31",
+    "code": "Q4SAV26",
+    "days": 30,
+    "confirmed": [
+     "bonus",
+     "need",
+     "deposit",
+     "within",
+     "ends",
+     "fee",
+     "avoid",
+     "stay",
+     "paid",
+     "limit"
+    ],
+    "rows": {
+     "deposit": "$15,000+ from outside U.S. Bank, kept through day 60",
+     "paid": "Within 30 days after the month you finish"
+    }
+   }
+  }
+ },
+ "merged": {}
 }
